@@ -1,1 +1,1 @@
-import{readdirSync as r,readFileSync as f,writeFileSync as w}from"node:fs";const n=r("/input")[0];w("/output/"+n.replace(/\.in$/,".out"),f("/input/"+n,"utf8").split("\n").map(l=>[...l].map((c,i,a)=>a[i^1]??c).join("")).join("\n"));
+import{readdirSync as r,readFileSync as f,writeFileSync as w}from"node:fs";const n=r("/input")[0];w("/output/"+n.replace(/\.in$/,".out"),f("/input/"+n,"utf8").split("\n").map(l=>[...l].map((c,i,a)=>a[i^1]||c).join("")).join("\n"));
